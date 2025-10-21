@@ -1,0 +1,92 @@
+﻿go : WORK=C:\Users\GILSON~1\AppData\Local\Temp\go-build1940821494
+At line:1 char:1
++ go run -x main.go 2>&1 | Out-File .\go_run_trace.txt -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WORK=C:\Users\G...build1940821494:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vendor\github.com\gin-gonic\gin\response_writer.go:8:2: package bufio is not in std (E:\src\bufio)
+vendor\github.com\gin-gonic\gin\recovery.go:8:2: package bytes is not in std (E:\src\bytes)
+vendor\github.com\gin-gonic\gin\auth.go:8:2: package crypto/subtle is not in std (E:\src\crypto\subtle)
+vendor\github.com\gin-gonic\gin\auth.go:9:2: package encoding/base64 is not in std (E:\src\encoding\base64)
+vendor\github.com\gin-gonic\gin\utils.go:8:2: package encoding/xml is not in std (E:\src\encoding\xml)
+vendor\github.com\gin-gonic\gin\context.go:8:2: package errors is not in std (E:\src\errors)
+vendor\github.com\gin-gonic\gin\mode.go:8:2: package flag is not in std (E:\src\flag)
+vendor\github.com\gin-gonic\gin\context.go:9:2: package fmt is not in std (E:\src\fmt)
+vendor\github.com\gin-contrib\sse\sse-encoder.go:8:2: package encoding/json is not in std (E:\src\encoding\json)
+vendor\github.com\gin-contrib\sse\sse-decoder.go:9:2: package io is not in std (E:\src\io)
+vendor\github.com\gin-contrib\sse\sse-encoder.go:11:2: package net/http is not in std (E:\src\net\http)
+vendor\github.com\gin-contrib\sse\sse-encoder.go:12:2: package reflect is not in std (E:\src\reflect)
+vendor\github.com\gin-contrib\sse\sse-encoder.go:13:2: package strconv is not in std (E:\src\strconv)
+vendor\github.com\gin-contrib\sse\sse-encoder.go:14:2: package strings is not in std (E:\src\strings)
+vendor\github.com\gin-gonic\gin\internal\bytesconv\bytesconv.go:8:2: package unsafe is not in std (E:\src\unsafe)
+vendor\github.com\go-playground\validator\v10\baked_in.go:5:2: package cmp is not in std (E:\src\cmp)
+vendor\github.com\go-playground\validator\v10\baked_in.go:6:2: package context is not in std (E:\src\context)
+vendor\github.com\go-playground\validator\v10\baked_in.go:7:2: package crypto/sha256 is not in std (E:\src\crypto\sha256)
+vendor\github.com\go-playground\validator\v10\baked_in.go:8:2: package encoding/hex is not in std (E:\src\encoding\hex)
+vendor\golang.org\x\net\html\iter.go:9:8: package iter is not in std (E:\src\iter)
+vendor\golang.org\x\net\html\escape.go:10:2: package unicode/utf8 is not in std (E:\src\unicode\utf8)
+vendor\github.com\gabriel-vasile\mimetype\internal\magic\binary.go:5:2: package debug/macho is not in std 
+(E:\src\debug\macho)
+vendor\github.com\gabriel-vasile\mimetype\internal\magic\archive.go:5:2: package encoding/binary is not in std 
+(E:\src\encoding\binary)
+vendor\github.com\gabriel-vasile\mimetype\internal\magic\text_csv.go:6:2: package encoding/csv is not in std 
+(E:\src\encoding\csv)
+vendor\github.com\gabriel-vasile\mimetype\internal\json\json.go:37:2: package sync is not in std (E:\src\sync)
+vendor\github.com\gabriel-vasile\mimetype\internal\magic\text.go:6:2: package time is not in std (E:\src\time)
+vendor\github.com\gabriel-vasile\mimetype\mime.go:4:2: package mime is not in std (E:\src\mime)
+vendor\github.com\gabriel-vasile\mimetype\mimetype.go:11:2: package os is not in std (E:\src\os)
+vendor\github.com\gabriel-vasile\mimetype\mimetype.go:12:2: package sync/atomic is not in std (E:\src\sync\atomic)
+vendor\github.com\go-playground\universal-translator\import_export.go:7:2: package path/filepath is not in std 
+(E:\src\path\filepath)
+vendor\golang.org\x\crypto\sha3\hashes.go:12:2: package crypto is not in std (E:\src\crypto)
+vendor\golang.org\x\sys\cpu\byteorder.go:8:2: package runtime is not in std (E:\src\runtime)
+vendor\golang.org\x\crypto\sha3\hashes.go:13:2: package hash is not in std (E:\src\hash)
+vendor\golang.org\x\crypto\sha3\shake.go:24:2: package math/bits is not in std (E:\src\math\bits)
+vendor\golang.org\x\text\internal\tag\tag.go:8:8: package sort is not in std (E:\src\sort)
+vendor\github.com\go-playground\validator\v10\baked_in.go:12:2: package io/fs is not in std (E:\src\io\fs)
+vendor\github.com\go-playground\validator\v10\baked_in.go:13:2: package net is not in std (E:\src\net)
+vendor\github.com\go-playground\validator\v10\baked_in.go:14:2: package net/mail is not in std (E:\src\net\mail)
+vendor\github.com\go-playground\validator\v10\baked_in.go:15:2: package net/url is not in std (E:\src\net\url)
+vendor\github.com\go-playground\validator\v10\postcode_regexes.go:4:2: package regexp is not in std (E:\src\regexp)
+vendor\github.com\go-playground\validator\v10\baked_in.go:21:2: package syscall is not in std (E:\src\syscall)
+vendor\github.com\goccy\go-yaml\decode.go:6:2: package encoding is not in std (E:\src\encoding)
+vendor\github.com\goccy\go-yaml\ast\ast.go:7:2: package math is not in std (E:\src\math)
+vendor\github.com\goccy\go-yaml\decode.go:10:2: package maps is not in std (E:\src\maps)
+vendor\github.com\goccy\go-yaml\stdlib_quote.go:15:2: package unicode is not in std (E:\src\unicode)
+vendor\github.com\pelletier\go-toml\v2\marshaler.go:11:2: package slices is not in std (E:\src\slices)
+vendor\github.com\ugorji\go\codec\json.base.go:7:2: package encoding/base32 is not in std (E:\src\encoding\base32)
+vendor\github.com\ugorji\go\codec\cbor.mono.generated.go:13:2: package math/big is not in std (E:\src\math\big)
+vendor\github.com\ugorji\go\codec\msgpack.base.go:9:2: package net/rpc is not in std (E:\src\net\rpc)
+vendor\github.com\ugorji\go\codec\helper.go:203:2: package runtime/debug is not in std (E:\src\runtime\debug)
+vendor\github.com\ugorji\go\codec\json.mono.generated.go:21:2: package unicode/utf16 is not in std (E:\src\unicode\utf16)
+vendor\google.golang.org\protobuf\internal\detrand\rand.go:14:2: package hash/fnv is not in std (E:\src\hash\fnv)
+vendor\google.golang.org\protobuf\internal\strs\strings.go:9:2: package go/token is not in std (E:\src\go\token)
+vendor\github.com\gin-gonic\gin\binding\form_mapping.go:10:2: package mime/multipart is not in std 
+(E:\src\mime\multipart)
+vendor\github.com\gin-gonic\gin\binding\header.go:9:2: package net/textproto is not in std (E:\src\net\textproto)
+vendor\github.com\gin-gonic\gin\render\html.go:8:2: package html/template is not in std (E:\src\html\template)
+vendor\github.com\quic-go\quic-go\http3\gzip_reader.go:8:2: package compress/gzip is not in std (E:\src\compress\gzip)
+vendor\github.com\quic-go\quic-go\http3\server.go:5:2: package crypto/tls is not in std (E:\src\crypto\tls)
+vendor\github.com\quic-go\quic-go\stateless_reset.go:4:2: package crypto/hmac is not in std (E:\src\crypto\hmac)
+vendor\github.com\quic-go\quic-go\packet_packer.go:4:2: package crypto/rand is not in std (E:\src\crypto\rand)
+vendor\github.com\quic-go\quic-go\internal\protocol\version.go:8:2: package math/rand/v2 is not in std 
+(E:\src\math\rand\v2)
+vendor\github.com\quic-go\quic-go\internal\utils\log.go:5:2: package log is not in std (E:\src\log)
+vendor\github.com\quic-go\quic-go\internal\wire\transport_parameters.go:9:2: package net/netip is not in std 
+(E:\src\net\netip)
+vendor\github.com\quic-go\quic-go\internal\handshake\cipher_suite.go:5:2: package crypto/aes is not in std 
+(E:\src\crypto\aes)
+vendor\github.com\quic-go\quic-go\internal\handshake\cipher_suite.go:6:2: package crypto/cipher is not in std 
+(E:\src\crypto\cipher)
+vendor\github.com\quic-go\quic-go\internal\handshake\token_generator.go:5:2: package encoding/asn1 is not in std 
+(E:\src\encoding\asn1)
+vendor\golang.org\x\text\unicode\bidi\bracket.go:8:2: package container/list is not in std (E:\src\container\list)
+vendor\github.com\quic-go\quic-go\http3\client.go:8:2: package log/slog is not in std (E:\src\log\slog)
+vendor\github.com\quic-go\quic-go\http3\client.go:10:2: package net/http/httptrace is not in std 
+(E:\src\net\http\httptrace)
+vendor\golang.org\x\net\http2\transport.go:23:2: package math/rand is not in std (E:\src\math\rand)
+vendor\github.com\gin-gonic\gin\recovery.go:15:2: package net/http/httputil is not in std (E:\src\net\http\httputil)
+vendor\github.com\gin-gonic\gin\gin.go:13:2: package path is not in std (E:\src\path)
+main.go:4:2: package laundry-backend/config is not in std (E:\src\laundry-backend\config)
+main.go:5:2: package laundry-backend/routes is not in std (E:\src\laundry-backend\routes)
